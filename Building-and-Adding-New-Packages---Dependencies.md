@@ -9,7 +9,8 @@ Gatsby
 ` curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash - `
 
 ### Creating Releases
-
+<br>
+`rm -rf .cache && rm -rf public/` <br>
 `rm yar.lock && rm package-lock.json` <br>
 `rm -rf node_modules`  <br>
 `yarn`  <br>
